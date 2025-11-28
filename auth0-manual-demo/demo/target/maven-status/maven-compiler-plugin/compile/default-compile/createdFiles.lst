@@ -1,0 +1,5 @@
+com\example\auth0manual\config\Auth0Properties.class
+com\example\auth0manual\controller\AuthController.class
+com\example\auth0manual\service\Auth0TokenService$TokenResponse.class
+com\example\auth0manual\service\Auth0TokenService.class
+com\example\auth0manual\Auth0ManualApplication.class

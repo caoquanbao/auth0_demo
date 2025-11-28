@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+auth0:
+  domain: dev-ou4dadflesol3ifl.us.auth0.com
+  client-id: WxlqyCNLMbfk9i9TQ48P0L1NZlrle3kF
+  client-secret: d-82KozMuwget7Xsq_cKO05FRJhjgV4R32llXUj1Rbs3by1CKPO_jEQoaBoizMqf
+  redirect-uri: http://localhost:8080/login/oauth2/code/auth0
+  scope: openid profile email
